@@ -7,19 +7,19 @@
 
   </style>
   <text x="30" y="30" font-size="10.5" fill="#475569" text-anchor="start" font-weight="600" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" letter-spacing="1.6" >TOOLKIT</text>
-  <rect x="30" y="56" width="403.52" height="22" fill="#c2447e" />
-  <rect x="435.52" y="56" width="225.18" height="22" fill="#5a4fb0" />
-  <rect x="662.7" y="56" width="67.56" height="22" fill="#0f9e8e" />
-  <rect x="732.26" y="56" width="9.1" height="22" fill="#3a6bc4" />
-  <rect x="743.36" y="56" width="25.16" height="22" fill="#84809a" />
+  <rect x="30" y="56" width="396.12" height="22" fill="#c2447e" />
+  <rect x="428.12" y="56" width="234.06" height="22" fill="#5a4fb0" />
+  <rect x="664.1800000000001" y="56" width="66.82000000000001" height="22" fill="#0f9e8e" />
+  <rect x="733.0000000000001" y="56" width="8.36" height="22" fill="#3a6bc4" />
+  <rect x="743.3600000000001" y="56" width="25.16" height="22" fill="#84809a" />
   <rect x="30" y="97" width="10" height="10" fill="#c2447e" />
-  <text x="48" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Jupyter Notebook  54.8%</text>
+  <text x="48" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Jupyter Notebook  53.8%</text>
   <rect x="225.79999999999998" y="97" width="10" height="10" fill="#5a4fb0" />
-  <text x="243.79999999999998" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Python  30.7%</text>
+  <text x="243.79999999999998" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Python  31.9%</text>
   <rect x="355.6" y="97" width="10" height="10" fill="#0f9e8e" />
-  <text x="373.6" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Shell  9.4%</text>
+  <text x="373.6" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Shell  9.3%</text>
   <rect x="472.20000000000005" y="97" width="10" height="10" fill="#3a6bc4" />
-  <text x="490.20000000000005" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Astro  1.5%</text>
+  <text x="490.20000000000005" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Astro  1.4%</text>
   <rect x="588.8000000000001" y="97" width="10" height="10" fill="#84809a" />
   <text x="606.8000000000001" y="106" font-size="11.5" fill="#27222c" text-anchor="start" font-weight="normal" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" >Other  3.4%</text>
 </svg>
